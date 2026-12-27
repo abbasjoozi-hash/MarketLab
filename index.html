@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b10"><meta name="description" content="MarketLab - ابزار آموزشی تحلیل بازار">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>MarketLab | تحلیل آموزشی بازار</title>
+</head>
+<body>
+<header><div class="brand"><span class="mark">M</span><div><b>MARKETLAB</b><small>تحلیل آموزشی بازار</small></div></div><span class="live"><i></i> نمودار آنلاین</span></header>
+<main>
+<section class="hero"><p class="eyebrow">MULTI-TIMEFRAME ANALYSIS</p><h1>تحلیل چندمرحله‌ای بازار</h1><p>ابزار آموزشی برای بررسی روند، مومنتوم و هم‌گرایی اندیکاتورها</p></section>
+<section class="panel">
+<div class="panel-head"><h2>انتخاب بازار</h2><span class="tag">نسخه آزمایشی</span></div>
+<div class="tabs"><button class="active" data-market="XAUUSD">طلای جهانی</button><button data-market="IR">بورس ایران</button></div>
+<div class="symbol-row"><label for="symbol">نماد</label><input id="symbol" value="XAUUSD" autocomplete="off"><button id="load">نمایش</button></div>
+<div class="frames"><button data-frame="1">۱ دقیقه</button><button class="active" data-frame="5">۵ دقیقه</button><button data-frame="15">۱۵ دقیقه</button></div>
+<div id="chart" class="chart"><iframe title="نمودار زنده طلا" src="https://www.tradingview.com/widgetembed/?frameElementId=tv&symbol=OANDA%3AXAUUSD&interval=5&hidesidetoolbar=1&symboledit=1&saveimage=0&toolbarbg=090b10&studies=[]&theme=dark&style=1&timezone=Etc%2FUTC&withdateranges=1&hideideas=1&locale=fa" allowtransparency="true" frameborder="0"></iframe></div>
+<p class="hint" id="chartHint">نمودار از سرویس TradingView بارگذاری می‌شود؛ قیمت و داده‌ها تابع دسترسی آن سرویس هستند.</p>
+</section>
+<section class="panel">
+<div class="panel-head"><h2>چک‌لیست تحلیل</h2><span class="tag gold">آموزشی</span></div>
+<div class="grid">
+<article><small>روند ۱۵ دقیقه</small><b>نیازمند بررسی</b><p>EMA 20 / EMA 50 و ساختار سقف‌وکف</p></article>
+<article><small>تأیید ۵ دقیقه</small><b>نیازمند بررسی</b><p>RSI / MACD و حجم معاملات</p></article>
+<article><small>جزئیات ۱ دقیقه</small><b>نیازمند بررسی</b><p>پولبک، کندل و VWAP</p></article>
+<article><small>کیفیت داده</small><b>اتصال نمودار</b><p>اندیکاتورها هنوز از داده خام محاسبه نمی‌شوند</p></article>
+</div>
+<div class="notice">این نسخه، نمودار آنلاین را نمایش می‌دهد اما هنوز موتور محاسبه سیگنال زنده ندارد. هیچ درصد اطمینان یا توصیه خریدوفروشی جعل نمی‌شود.</div>
+</section>
+<section class="panel">
+<div class="panel-head"><h2>واژه‌نامه سریع</h2></div>
+<details><summary>EMA 20 و EMA 50</summary><p>میانگین متحرک نمایی برای مطالعه جهت و پویایی روند؛ به‌تنهایی معیار تصمیم نیست.</p></details>
+<details><summary>RSI و MACD</summary><p>ابزارهای مومنتوم برای بررسی شتاب حرکت و واگرایی؛ در بازارهای مختلف ممکن است خطا داشته باشند.</p></details>
+<details><summary>حجم و VWAP</summary><p>برای مطالعه مشارکت معاملات و میانگین قیمت وزنی؛ کیفیت داده حجم اهمیت زیادی دارد.</p></details>
+</section>
+<footer>MarketLab • نسخه آموزشی اولیه • بدون توصیه مالی</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
